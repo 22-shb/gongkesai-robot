@@ -1,0 +1,18 @@
+id: task2_large_target
+name: Task2 Large Target
+name[zh]: 任务二大靶_标定与找靶
+version: 1.4.0
+author: team
+icon: ''
+desc: Shared calibration and tracking project, UART0 PIO, screen-center pixel error
+files:
+  - app.yaml
+  - main.py
+  - calibrate.py
+  - camera_setup.py
+  - config.py
+  - detection.py
+  - detector.py
+  - protocol.py
+  - uart0.py
+  - 项目运行说明.md

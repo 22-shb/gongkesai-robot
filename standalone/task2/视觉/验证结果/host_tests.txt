@@ -1,0 +1,6 @@
+T2-R4 verification summary
+Command: D:/ANACONDA/python.exe -m unittest discover -s tests -v
+Result: Ran 47 tests in 4.648s; OK
+Includes 5 new blue-recall cases, 6 bright-field cases, and existing protocol/configuration/runtime/standalone regressions.
+This file summarizes the observed tool output; full individual test results are in the chat tool output.
+Hardware verification: not performed.

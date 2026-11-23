@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {"title": "BNO085 航向纠偏与步进定距 · 设计方案", "locale": "zh-CN", "quality_profile": "showcase", "viewBox": [1480, 780]},
+  "components": [
+    {"id":"task","type":"frontend","label":"行驶任务","sublabel":"距离 mm · 目标航向","pos":[60,80],"size":[220,80]},
+    {"id":"planner","type":"backend","label":"距离与速度规划","sublabel":"80 mm / 3200 脉冲","pos":[440,80],"size":[240,80]},
+    {"id":"mixer","type":"backend","label":"底盘运动控制","sublabel":"基础速度 + 左右纠偏","pos":[840,80],"size":[240,80]},
+    {"id":"motors","type":"external","label":"ZDT 四轮驱动","sublabel":"USART3 左 / USART2 右","pos":[1200,80],"size":[240,80]},
+    {"id":"imu","type":"external","label":"BNO085 · RVC","sublabel":"USART6 / PC6 接收","pos":[60,380],"size":[220,80]},
+    {"id":"heading","type":"backend","label":"航向误差与 P / PD","sublabel":"目标 yaw − 当前 yaw","pos":[440,380],"size":[240,80]},
+    {"id":"progress","type":"backend","label":"轮位反馈与停止判定","sublabel":"四轮角度 → 中心里程估计","pos":[840,380],"size":[240,80]},
+    {"id":"supervisor","type":"security","label":"任务状态与故障监督","sublabel":"到距停止 · 超时停止","pos":[440,660],"size":[640,80]}
+  ],
+  "connections": [
+    {"from":"task","to":"planner","label":"目标距离"},
+    {"from":"planner","to":"mixer","label":"基础速度"},
+    {"from":"mixer","to":"motors","label":"Emm 指令"},
+    {"from":"imu","to":"heading","label":"有效 yaw"},
+    {"from":"heading","to":"mixer","label":"差速修正","fromSide":"right","toSide":"bottom","via":[[740,420],[740,210],[960,210]]},
+    {"from":"motors","to":"progress","label":"位置 / 状态"},
+    {"from":"progress","to":"planner","label":"剩余距离","fromSide":"top","toSide":"bottom"},
+    {"from":"heading","to":"supervisor","label":"IMU 新鲜度","fromSide":"bottom","toSide":"top"},
+    {"from":"progress","to":"supervisor","label":"到距 / 异常","fromSide":"bottom","toSide":"top"}
+  ]
+}

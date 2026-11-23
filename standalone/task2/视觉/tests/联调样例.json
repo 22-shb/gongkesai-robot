@@ -1,0 +1,80 @@
+{
+  "description": "Task2 large-target MODE3 integration fixtures. Pixel error right+, down+.",
+  "command_stop": "A5 00 00 5A",
+  "commands_start": {
+    "3": "A5 03 03 5A 6F 6B",
+    "1": "A5 03 01 5A 6F 6B",
+    "2": "A5 03 02 5A 6F 6B"
+  },
+  "sequence": [
+    3,
+    1,
+    2
+  ],
+  "reference": [
+    160,
+    120
+  ],
+  "cases": [
+    {
+      "name": "blue_right_up",
+      "color": 3,
+      "found": 1,
+      "score": 90,
+      "dx": 20,
+      "dy": -10,
+      "size": 80,
+      "hex": "A3 B3 03 03 01 5A 14 00 F6 FF 50 00 BA C3"
+    },
+    {
+      "name": "red_left_down",
+      "color": 1,
+      "found": 1,
+      "score": 80,
+      "dx": -103,
+      "dy": 7,
+      "size": 119,
+      "hex": "A3 B3 03 01 01 50 99 FF 07 00 77 00 6B C3"
+    },
+    {
+      "name": "green_center",
+      "color": 2,
+      "found": 1,
+      "score": 95,
+      "dx": 0,
+      "dy": 0,
+      "size": 80,
+      "hex": "A3 B3 03 02 01 5F 00 00 00 00 50 00 B5 C3"
+    },
+    {
+      "name": "blue_lost",
+      "color": 3,
+      "found": 0,
+      "score": 0,
+      "dx": 0,
+      "dy": 0,
+      "size": 0,
+      "hex": "A3 B3 03 03 00 00 00 00 00 00 00 00 06 C3"
+    },
+    {
+      "name": "red_lost",
+      "color": 1,
+      "found": 0,
+      "score": 0,
+      "dx": 0,
+      "dy": 0,
+      "size": 0,
+      "hex": "A3 B3 03 01 00 00 00 00 00 00 00 00 04 C3"
+    },
+    {
+      "name": "green_lost",
+      "color": 2,
+      "found": 0,
+      "score": 0,
+      "dx": 0,
+      "dy": 0,
+      "size": 0,
+      "hex": "A3 B3 03 02 00 00 00 00 00 00 00 00 05 C3"
+    }
+  ]
+}

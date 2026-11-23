@@ -1,0 +1,16 @@
+PASS paired25RPM: continuous XY,40ms refresh, near-center slowdown, Y continues at X zero, reversal confirmation, brief dropout bridge and300ms silence stop
+PASS acquired target lost: no autonomous scan or sustained left movement
+PASS persistent field residual/no feedback/no arrival/old pending: continuous M1/M2 writes, no E4/E6/E9, camera live
+PASS DX/M1 DY/M2 signs, X deadband permits repeated Y,300ms loss stop, fresh resume without motor confirmations, manual stop
+PASS single blue: stable visual -> stop M1/M2 -> fresh stationary M1 samples -> camera STOP -> latched DONE, no red/green or search
+PASS stale/wrong-color/score/duplicate reports never align; real TX error remains explicit and does not reset camera
+PASS bounded search without encoder/ACK; exhaust holds with camera live, target appearance resumes direct tracking
+PASS real signed MODE3 parser, split/concat/checksum
+ALL VISUAL-DIRECT TESTS PASS
+PASS real UART4 preparation: original zero retained, +260/-153/+378 shaft degrees, coordinated14/8/20RPM, no broadcast/release, feedback settle
+PASS production servo driver: BOTH channels first active PWM500us =0deg; no135/90deg first frame
+PASS real board: zero ACK waits/position polls in aiming, continuous camera-driven writes despite no replies, initial preparation unchanged
+PASS real board single blue: fresh M1 stationary confirmation then camera STOP, DONE ignores late frames, no red/green/scan/servo corrections
+PASS real board missing M1 feedback: explicit E6 AX1 STOP TIMEOUT, never false DONE
+PASS speed pair: both cached before one sync trigger,25RPM cap, partial UART write never triggers pair
+PASS OK-only firmware: exact A5 03 03 5A 4F 4B; 500ms retries; MODE3 RX; key disabled; ZERO arm/servo operations

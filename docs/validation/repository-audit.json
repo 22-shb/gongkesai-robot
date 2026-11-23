@@ -1,0 +1,66 @@
+{
+  "keil_projects": [
+    {
+      "path": "firmware/integrated/MDK-ARM/gongkesai.uvprojx",
+      "targets": [
+        "gongkesai",
+        "arm_readonly",
+        "arm_single_motor_test",
+        "arm_motor2_test",
+        "arm_motor3_test",
+        "arm_hand_teach",
+        "arm_teach_move",
+        "arm_ik_probe"
+      ],
+      "references_checked": 78
+    },
+    {
+      "path": "firmware/route-variants/MDK-ARM/gongkesai_route_variants.uvprojx",
+      "targets": [
+        "R41_MapOnly",
+        "R41_BallOnly"
+      ],
+      "references_checked": 71
+    },
+    {
+      "path": "standalone/task1/小车/MDK-ARM/任务1_YOLO逐球.uvprojx",
+      "targets": [
+        "task1_return_b"
+      ],
+      "references_checked": 63
+    },
+    {
+      "path": "standalone/task2/小车/MDK-ARM/uart5_ok_test.uvprojx",
+      "targets": [
+        "uart5_ok_test"
+      ],
+      "references_checked": 45
+    },
+    {
+      "path": "standalone/task2/小车/MDK-ARM/任务二大靶_M1M2_V2.uvprojx",
+      "targets": [
+        "task2_m1_m2_v2"
+      ],
+      "references_checked": 45
+    },
+    {
+      "path": "standalone/task3/小车/MDK-ARM/Task three.uvprojx",
+      "targets": [
+        "Task three"
+      ],
+      "references_checked": 47
+    }
+  ],
+  "python_files_parsed": 91,
+  "imported_files": 1238,
+  "modified_imports": [
+    "firmware/integrated/docs/arm-taught-poses.md",
+    "firmware/integrated/MDK-ARM/gongkesai.uvprojx",
+    "firmware/integrated/版本总览.md",
+    "standalone/task1/小车/tests/run-yolo-tests.ps1",
+    "standalone/task2/小车/tests/run-tests.ps1",
+    "standalone/task3/小车/tests/run-tests.ps1"
+  ],
+  "oversize_files": [],
+  "errors": []
+}

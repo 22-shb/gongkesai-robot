@@ -1,0 +1,44 @@
+[
+  {
+    "firmware": "integrated-T1D27.hex",
+    "bytes": 75416,
+    "hex_checksum": "PASS",
+    "flash_equal_to_original": true,
+    "sha256": "4874f541a724043339993ba42ac7ef524621d826a0f408b14e4a876dd09ac736"
+  },
+  {
+    "firmware": "route-map-only.hex",
+    "bytes": 39544,
+    "hex_checksum": "PASS",
+    "flash_equal_to_original": true,
+    "sha256": "a5faad20f6e941ef3437c64558919bbdd34cc49529bbf2ecf61d6f6c96dafbd9"
+  },
+  {
+    "firmware": "route-ball-only-BALL2.hex",
+    "bytes": 66280,
+    "hex_checksum": "PASS",
+    "flash_equal_to_original": true,
+    "sha256": "681bddc7031f6b168d7dee2b3f649cdd48b36e3c8bfee68c91ca6798b56fea00"
+  },
+  {
+    "firmware": "task1-yolo-drop.hex",
+    "bytes": 43444,
+    "hex_checksum": "PASS",
+    "flash_equal_to_original": true,
+    "sha256": "09527ec4f345d9381e02d86c79f63d427dcea52d5a4335901fca9d98859de565"
+  },
+  {
+    "firmware": "task2-yolo.hex",
+    "bytes": 23868,
+    "hex_checksum": "PASS",
+    "flash_equal_to_original": false,
+    "sha256": "896c5c3279c3b4a5d59b3de64a8524160774880ecf1427295263130248e5447f"
+  },
+  {
+    "firmware": "task3-v2.hex",
+    "bytes": 23888,
+    "hex_checksum": "PASS",
+    "flash_equal_to_original": false,
+    "sha256": "6b4ff9d2a7a4ae2ed73e694285220f676ec093e184a0156b6694f902606393de"
+  }
+]

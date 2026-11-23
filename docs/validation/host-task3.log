@@ -1,0 +1,9 @@
+PASS: Keil native compiler metadata, CPU memory layout, clean assembler arguments, explicit scatter, 39 local sources
+PASS: scan enable, braking, slot latch, X-only alignment and camera timeout
+PASS: scan enable, braking, slot latch, X-only alignment and camera timeout
+PASS: forward wheels, early brake, encoder limit, action 2, closed-grip recovery and PA0 stop
+PASS recovery driver: M2 and M3 move, M1 holds its measured position
+PASS real preparation driver: +260/+110/+90 shaft degrees; original zero retained, 18/8/6 RPM, no release, feedback settle
+PASS servo PWM: CH1-only and dual startup at 90 degrees, CH2 closes at 0 degrees, CH1 holds
+protocol + record state/timeout/retry/zero/stop tests PASS
+PASS real release driver: read all, stop all before any disable; verify free, never enable/move/retry after failure

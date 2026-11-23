@@ -1,0 +1,107 @@
+Running vision-task3
+PASS: Keil native compiler metadata, CPU memory layout, clean assembler arguments, explicit scatter, 39 local sources
+PASS: scan enable, braking, slot latch, X-only alignment and camera timeout
+PASS: scan enable, braking, slot latch, X-only alignment and camera timeout
+PASS: forward wheels, early brake, encoder limit, action 2, closed-grip recovery and PA0 stop
+PASS recovery driver: M2 and M3 move, M1 holds its measured position
+PASS real preparation driver: +260/+110/+90 shaft degrees; original zero retained, 18/8/6 RPM, no release, feedback settle
+PASS servo PWM: CH1-only and dual startup at 90 degrees, CH2 closes at 0 degrees, CH1 holds
+protocol + record state/timeout/retry/zero/stop tests PASS
+PASS real release driver: read all, stop all before any disable; verify free, never enable/move/retry after failure
+TASK3-V1.4-CONTINUOUS-SCAN aim QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+AIM: tap point, arrows fine tune, SAVE; no UART
+TASK3 AIM SAVED (224, 84) <REPO>\standalone\task3\视觉\tests\.work\a3695cab30214b00bae0fc1fc756c725\aim.json
+TASK3-V1.4-CONTINUOUS-SCAN track QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (224, 35)
+UART0 115200; FIXED QR (1, 3, 2) task3 default cone WAIT CMD4/ok
+TASK3-V1.0-CRUISE-SCAN track QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (223, 35)
+UART0 115200; FIXED QR (1, 3, 2) task3 default cone WAIT ASCII OK FROM CAR (CMD9 SELECTS SCAN)
+TASK3-V1.7-AIM-CALIB aim_calibrate QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (201, 99)
+AUTO AIM: START -> hold middle still -> SAVE; no UART
+TASK3 AUTO AIM SAVE ERROR OSError disk full
+TASK3 AUTO AIM SAVED (223, 84) <REPO>\standalone\task3\视觉\tests\.work\28ecaa24d80a45858103e113022b6854\aim.json
+TASK3-V1.7-AIM-CALIB aim_calibrate QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+AUTO AIM: START -> hold middle still -> SAVE; no UART
+TASK3 AUTO AIM SAVED (223, 84) <REPO>\standalone\task3\视觉\tests\.work\4e9743bde4d548be843836bde5b99287\aim.json
+TASK3-V1.0-CRUISE-SCAN track QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (223, 35)
+UART0 115200; FIXED QR (1, 3, 2) task3 default cone WAIT ASCII OK FROM CAR (CMD9 SELECTS SCAN)
+TASK3-V1.7-AIM-CALIB aim_calibrate QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+AUTO AIM: START -> hold middle still -> SAVE; no UART
+TASK3-V1.0-CRUISE-SCAN track QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 71)
+UART0 115200; FIXED QR (1, 3, 2) task3 default cone WAIT ASCII OK FROM CAR (CMD9 SELECTS SCAN)
+TASK3-V1.4-CONTINUOUS-SCAN reference QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+CALIBRATION: SNAP to sample
+TASK3 CALIBRATION SAVED <REPO>\standalone\task3\视觉\tests\.work\6c0daf4131ff4de0afc4b247d14b1787\test_main_reference.json {'observations': [{'shape': 2, 'rect': [239.0, 70.0, 32.0, 60.0], 'center': [255.0, 100.0], 'score': 0.9}], 'samples': 21, 'span_ms': 1000, 'image': 'captures/reference_2_1795357584585027900.jpg', 'saved_unix_ns': 1795357584652031900}
+TASK3-V1.4-CONTINUOUS-SCAN layout QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+CALIBRATION: SNAP to sample
+TASK3 CALIBRATION SAVED <REPO>\standalone\task3\视觉\tests\.work\6c0daf4131ff4de0afc4b247d14b1787\test_main_layout.json {'observations': [{'shape': 3, 'rect': [49.0, 70.0, 32.0, 60.0], 'center': [65.0, 100.0], 'score': 0.9}, {'shape': 1, 'rect': [144.0, 70.0, 32.0, 60.0], 'center': [160.0, 100.0], 'score': 0.9}, {'shape': 2, 'rect': [239.0, 70.0, 32.0, 60.0], 'center': [255.0, 100.0], 'score': 0.9}], 'samples': 21, 'span_ms': 1000, 'image': 'captures/layout_all_1795357584701440300.jpg', 'saved_unix_ns': 1795357584749273700}
+TASK3-V1.4-CONTINUOUS-SCAN reference QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+CALIBRATION: SNAP to sample
+TASK3 CALIBRATION SAVED <REPO>\standalone\task3\视觉\tests\.work\6c0daf4131ff4de0afc4b247d14b1787\test_采集标定_reference.json {'observations': [{'shape': 2, 'rect': [239.0, 70.0, 32.0, 60.0], 'center': [255.0, 100.0], 'score': 0.9}], 'samples': 21, 'span_ms': 1000, 'image': 'captures/reference_2_1795357585078447800.jpg', 'saved_unix_ns': 1795357585244896600}
+TASK3-V1.4-CONTINUOUS-SCAN layout QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+CALIBRATION: SNAP to sample
+TASK3 CALIBRATION SAVED <REPO>\standalone\task3\视觉\tests\.work\6c0daf4131ff4de0afc4b247d14b1787\test_采集标定_layout.json {'observations': [{'shape': 3, 'rect': [49.0, 70.0, 32.0, 60.0], 'center': [65.0, 100.0], 'score': 0.9}, {'shape': 1, 'rect': [144.0, 70.0, 32.0, 60.0], 'center': [160.0, 100.0], 'score': 0.9}, {'shape': 2, 'rect': [239.0, 70.0, 32.0, 60.0], 'center': [255.0, 100.0], 'score': 0.9}], 'samples': 21, 'span_ms': 1000, 'image': 'captures/layout_all_1795357585317717800.jpg', 'saved_unix_ns': 1795357585444739700}
+TASK3-V1.4-CONTINUOUS-SCAN reference QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+CALIBRATION: SNAP to sample
+TASK3 CALIBRATION SAVED <REPO>\standalone\task3\视觉\tests\.work\6c0daf4131ff4de0afc4b247d14b1787\test_任务识别标定_reference.json {'observations': [{'shape': 2, 'rect': [239.0, 70.0, 32.0, 60.0], 'center': [255.0, 100.0], 'score': 0.9}], 'samples': 21, 'span_ms': 1000, 'image': 'captures/reference_2_1795357585850805900.jpg', 'saved_unix_ns': 1795357585951318900}
+TASK3-V1.4-CONTINUOUS-SCAN layout QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+CALIBRATION: SNAP to sample
+TASK3 CALIBRATION SAVED <REPO>\standalone\task3\视觉\tests\.work\6c0daf4131ff4de0afc4b247d14b1787\test_任务识别标定_layout.json {'observations': [{'shape': 3, 'rect': [49.0, 70.0, 32.0, 60.0], 'center': [65.0, 100.0], 'score': 0.9}, {'shape': 1, 'rect': [144.0, 70.0, 32.0, 60.0], 'center': [160.0, 100.0], 'score': 0.9}, {'shape': 2, 'rect': [239.0, 70.0, 32.0, 60.0], 'center': [255.0, 100.0], 'score': 0.9}], 'samples': 21, 'span_ms': 1000, 'image': 'captures/layout_all_1795357586137315600.jpg', 'saved_unix_ns': 1795357586360144300}
+TASK3-V1.4-CONTINUOUS-SCAN reference QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+CALIBRATION: SNAP to sample
+TASK3 CALIBRATION SAVED <REPO>\standalone\task3\视觉\tests\.work\6c0daf4131ff4de0afc4b247d14b1787\test_设置中心点_reference.json {'observations': [{'shape': 2, 'rect': [239.0, 70.0, 32.0, 60.0], 'center': [255.0, 100.0], 'score': 0.9}], 'samples': 21, 'span_ms': 1000, 'image': 'captures/reference_2_1795357586679550600.jpg', 'saved_unix_ns': 1795357586712842600}
+TASK3-V1.4-CONTINUOUS-SCAN layout QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+CALIBRATION: SNAP to sample
+TASK3 CALIBRATION SAVED <REPO>\standalone\task3\视觉\tests\.work\6c0daf4131ff4de0afc4b247d14b1787\test_设置中心点_layout.json {'observations': [{'shape': 3, 'rect': [49.0, 70.0, 32.0, 60.0], 'center': [65.0, 100.0], 'score': 0.9}, {'shape': 1, 'rect': [144.0, 70.0, 32.0, 60.0], 'center': [160.0, 100.0], 'score': 0.9}, {'shape': 2, 'rect': [239.0, 70.0, 32.0, 60.0], 'center': [255.0, 100.0], 'score': 0.9}], 'samples': 21, 'span_ms': 1000, 'image': 'captures/layout_all_1795357586847161900.jpg', 'saved_unix_ns': 1795357586923253800}
+TASK3-V1.4-CONTINUOUS-SCAN reference QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+CALIBRATION: SNAP to sample
+TASK3 CALIBRATION SAVED <REPO>\standalone\task3\视觉\tests\.work\6c0daf4131ff4de0afc4b247d14b1787\test_任务三直接识别_等待OK_reference.json {'observations': [{'shape': 2, 'rect': [239.0, 70.0, 32.0, 60.0], 'center': [255.0, 100.0], 'score': 0.9}], 'samples': 21, 'span_ms': 1000, 'image': 'captures/reference_2_1795357587360667900.jpg', 'saved_unix_ns': 1795357587416194200}
+TASK3-V1.4-CONTINUOUS-SCAN layout QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+CALIBRATION: SNAP to sample
+TASK3 CALIBRATION SAVED <REPO>\standalone\task3\视觉\tests\.work\6c0daf4131ff4de0afc4b247d14b1787\test_任务三直接识别_等待OK_layout.json {'observations': [{'shape': 3, 'rect': [49.0, 70.0, 32.0, 60.0], 'center': [65.0, 100.0], 'score': 0.9}, {'shape': 1, 'rect': [144.0, 70.0, 32.0, 60.0], 'center': [160.0, 100.0], 'score': 0.9}, {'shape': 2, 'rect': [239.0, 70.0, 32.0, 60.0], 'center': [255.0, 100.0], 'score': 0.9}], 'samples': 21, 'span_ms': 1000, 'image': 'captures/layout_all_1795357587562905300.jpg', 'saved_unix_ns': 1795357587599935000}
+TASK3-V1.4-CONTINUOUS-SCAN reference QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+CALIBRATION: SNAP to sample
+TASK3 CALIBRATION SAVED <REPO>\standalone\task3\视觉\tests\.work\6c0daf4131ff4de0afc4b247d14b1787\test_中间人质中心标定_按键开始_reference.json {'observations': [{'shape': 2, 'rect': [239.0, 70.0, 32.0, 60.0], 'center': [255.0, 100.0], 'score': 0.9}], 'samples': 21, 'span_ms': 1000, 'image': 'captures/reference_2_1795357587834622300.jpg', 'saved_unix_ns': 1795357587891168500}
+TASK3-V1.4-CONTINUOUS-SCAN layout QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+CALIBRATION: SNAP to sample
+TASK3 CALIBRATION SAVED <REPO>\standalone\task3\视觉\tests\.work\6c0daf4131ff4de0afc4b247d14b1787\test_中间人质中心标定_按键开始_layout.json {'observations': [{'shape': 3, 'rect': [49.0, 70.0, 32.0, 60.0], 'center': [65.0, 100.0], 'score': 0.9}, {'shape': 1, 'rect': [144.0, 70.0, 32.0, 60.0], 'center': [160.0, 100.0], 'score': 0.9}, {'shape': 2, 'rect': [239.0, 70.0, 32.0, 60.0], 'center': [255.0, 100.0], 'score': 0.9}], 'samples': 21, 'span_ms': 1000, 'image': 'captures/layout_all_1795357587952269100.jpg', 'saved_unix_ns': 1795357588025093100}
+TASK3 RAW-NPU output nodes {'/model.23/Sigmoid_output_0': [1, 4, 1680], '/model.23/dfl/conv/Conv_output_0': [1, 4, 1680, 1]}
+TASK3 MODEL <REPO>\standalone\task3\视觉\models\hostage_yolo11s.mud labels ['cylinder', 'cone', 'waist_drum', 'bucket'] backend=raw dual_buff=False
+TASK3 MODEL <REPO>\standalone\task3\视觉\models\hostage_yolo11s.mud labels ['cone', 'bucket', 'waist_drum', 'cylinder'] backend=sdk dual_buff=False
+TASK3-V1.4-CONTINUOUS-SCAN reference QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+CALIBRATION: SNAP to sample
+TASK3 CALIBRATION SAVED <REPO>\standalone\task3\视觉\tests\.work\d570b9a68725432f982f4dba4c807ba6\calibration.json {'observations': [{'shape': 2, 'rect': [239.0, 70.0, 32.0, 60.0], 'center': [255.0, 100.0], 'score': 0.9}], 'samples': 21, 'span_ms': 1000, 'image': 'captures/reference_2_1795357589228093600.jpg', 'saved_unix_ns': 1795357589251584300}
+TASK3-V1.4-CONTINUOUS-SCAN layout QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+CALIBRATION: SNAP to sample
+TASK3 CALIBRATION SAVED <REPO>\standalone\task3\视觉\tests\.work\5a7f65fc01c34d06a5d0ce3b63cbd0ec\calibration.json {'observations': [{'shape': 3, 'rect': [49.0, 70.0, 32.0, 60.0], 'center': [65.0, 100.0], 'score': 0.9}, {'shape': 1, 'rect': [144.0, 70.0, 32.0, 60.0], 'center': [160.0, 100.0], 'score': 0.9}, {'shape': 2, 'rect': [239.0, 70.0, 32.0, 60.0], 'center': [255.0, 100.0], 'score': 0.9}], 'samples': 21, 'span_ms': 1000, 'image': 'captures/layout_all_1795357589343745100.jpg', 'saved_unix_ns': 1795357589363915900}
+TASK3-V1.4-CONTINUOUS-SCAN track QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 71)
+UART0 115200; FIXED QR (1, 3, 2) task3 default cone WAIT CMD4/ok
+TASK3-V1.4-CONTINUOUS-SCAN reference QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+CALIBRATION: SNAP to sample
+TASK3 SAVE ERROR OSError disk full
+TASK3-V1.4-CONTINUOUS-SCAN reference QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+CALIBRATION: SNAP to sample
+TASK3-V1.4-CONTINUOUS-SCAN track QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 120)
+UART0 115200; FIXED QR (1, 3, 2) task3 default cone WAIT CMD4/ok
+TASK3 CAPTURE/INFERENCE ERROR 1 RuntimeError Camera read timed out
+TASK3 track warmup 0 progress None status LOST / AMBIGUOUS centers [] TX a3 b3 04 02 00 00 00 00 00 00 00 00 06 c3
+TASK3-V1.0-CRUISE-SCAN track QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 71)
+UART0 115200; FIXED QR (1, 3, 2) task3 default cone WAIT ASCII OK FROM CAR (CMD9 SELECTS SCAN)
+TASK3 TEACH OPEN ERROR OSError('disk full')
+TASK3-V1.0-CRUISE-SCAN track QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 71)
+UART0 115200; FIXED QR (1, 3, 2) task3 default cone WAIT ASCII OK FROM CAR (CMD9 SELECTS SCAN)
+TASK3 TEACH MODE: inference stopped; original PA0 zero will be recorded
+ARM RECORD FILE: <REPO>\standalone\task3\视觉\tests\.work\d5d3afa54b90459a9364f67ab0114707\arm_20261122_142629_0000007B_000.csv
+ARM RECORD SAVED: <REPO>\standalone\task3\视觉\tests\.work\d5d3afa54b90459a9364f67ab0114707\arm_20261122_142629_0000007B_000.csv (10 rows)
+TASK3-V1.0-CRUISE-SCAN track QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 71)
+UART0 115200; FIXED QR (1, 3, 2) task3 default cone WAIT ASCII OK FROM CAR (CMD9 SELECTS SCAN)
+TASK3 TEACH MODE: inference stopped; original PA0 zero will be recorded
+ARM RECORD FILE: <REPO>\standalone\task3\视觉\tests\.work\ee70cf4a8c2746e39f8b14def5ea5178\arm_20261122_142630_0000007B_000.csv
+ARM RECORD SAVED: <REPO>\standalone\task3\视觉\tests\.work\ee70cf4a8c2746e39f8b14def5ea5178\arm_20261122_142630_0000007B_000.csv (1 rows)
+TASK3-V1.0-CRUISE-SCAN track QR=132 {'width': 320, 'height': 240, 'fps': 25, 'hmirror': False, 'vflip': False, 'light': 0, 'exposure': 'auto', 'white_balance': 'auto'} REF (160, 71)
+UART0 115200; FIXED QR (1, 3, 2) task3 default cone WAIT ASCII OK FROM CAR (CMD9 SELECTS SCAN)
+...................................................................................
+----------------------------------------------------------------------
+Ran 83 tests in 10.400s
+
+OK
+vision-task3 PASS

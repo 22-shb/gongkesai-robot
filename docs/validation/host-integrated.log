@@ -1,0 +1,132 @@
+servo startup: CH1 first pulse 648us/20deg, CH2 first pulse 500us/0deg, preload and rollback PASS
+servo_pwm: PASS (two channels, 0..270 deg, 39.6 s simulated sweep)
+arm_chassis_teach: first forward + arm goal; step-2 finish -> home + step 3; faults and stop PASS
+R41: QR goes straight to Task1 view, travel holds it, first turn sends no arm move PASS
+arm_chassis_teach: first forward + arm goal; step-2 finish -> home + step 3; faults and stop PASS
+R41: QR goes straight to Task1 view, travel holds it, first turn sends no arm move PASS
+arm_chassis_teach: first forward + arm goal; step-2 finish -> home + step 3; faults and stop PASS
+Task 3 route handoff: PASS
+PA0 direct map start without delay/QR, stop verification, faults/no-repeat/wrap PASS
+arm_chassis_sequence: PASS
+arm_button: debounce, boot-held rejection, one edge, release and tick wrap PASS
+arm_button: PASS
+arm travel hold: one small bump or missed reply recovers; sustained drift, large drift, stall and loss stop PASS
+opening fold: photo-sized M3 deflection passes return and travel; larger error and stall stop PASS
+zero launch: M2 drift allowed below 65 joint degrees, corrected relative move and stall stop PASS
+arm_action1: immediate fixed action, duplicate gating, manual zero, alternating poses, UART4 sync, stop and faults PASS
+arm_taught_move: PASS
+QR gate valid input, cancellation, blocked/reentrant/old data, timeout and wrap PASS
+qr_wait: PASS
+arm_motor_release: stop/disable all UART4 IDs, verified flags, faults PASS
+arm_motor_release: PASS
+arm_motor_test: selected UART4 axis, CW/CCW frames, gating, quiet bus, faults PASS
+arm_motor_test: PASS
+arm_motor: UART4 reads, malformed frames, timeouts, capture atomicity PASS
+arm_motor: PASS
+bno085_rvc: PASS
+arc geometry, joint completion, slip, wrap, faults and stop latch: PASS
+arc_control: PASS
+turn 110RPM accepted, 111 rejected, old 30RPM cap removed, fine approach retained PASS
+turn_control smoke tests: PASS
+turn_control: PASS
+position timeout: acceleration-aware budget, RX/deadline/driver distinction survives stop PASS
+zdt_x42s smoke tests: PASS
+zdt_x42s: PASS
+660mm straight: gradual 80RPM/s ramp, earlier distance-based braking PASS
+endpoint recovery: distance/IMU/drive/timeout/large error and retries exhausted: PASS
+post-stop 0.28 degree drift: zero-forward fine recovery and stop gate: PASS
+0.3 degree drift produces effective correction; distance holds during alignment: PASS
+navigation smoke tests: PASS
+navigation: PASS
+diagonal: left/right vector projection, yaw correction, endpoint stop and fault PASS
+diagonal_heading: PASS
+moving yaw 40RPM +3deg: recovered 2120ms final 0.151deg
+moving yaw 40RPM -3deg: recovered 2120ms final -0.151deg
+moving yaw 110RPM +3deg: recovered 2120ms final 0.151deg
+moving yaw 110RPM -3deg: recovered 2120ms final -0.151deg
+lagged 660mm/100RPM delay30ms: R2 physical655.07 feedback655.07 at5660ms
+lagged 660mm/100RPM delay60ms: R2 physical656.64 feedback656.64 at5620ms
+lagged 660mm/100RPM delay90ms: R2 physical658.29 feedback658.29 at5580ms
+lagged -660mm/100RPM delay30ms: R2 physical-655.07 feedback-655.07 at5660ms
+lagged -660mm/100RPM delay60ms: R2 physical-656.64 feedback-656.64 at5620ms
+lagged -660mm/100RPM delay90ms: R2 physical-658.29 feedback-658.29 at5580ms
+lagged 550mm/100RPM delay30ms: R2 physical546.06 feedback546.06 at5340ms
+lagged 550mm/100RPM delay60ms: R2 physical546.47 feedback546.47 at5300ms
+lagged 550mm/100RPM delay90ms: R2 physical547.96 feedback547.96 at5260ms
+lagged 930mm/100RPM delay30ms: R2 physical925.65 feedback925.65 at6340ms
+lagged 930mm/100RPM delay60ms: R2 physical926.38 feedback926.38 at6280ms
+lagged 930mm/100RPM delay90ms: R2 physical928.20 feedback928.20 at6240ms
+lagged 1610mm/100RPM delay30ms: R2 physical1605.53 feedback1605.53 at7960ms
+lagged 1610mm/100RPM delay60ms: R2 physical1607.27 feedback1607.27 at7920ms
+lagged 1610mm/100RPM delay90ms: R2 physical1608.09 feedback1608.09 at7860ms
+lagged 1730mm/100RPM delay30ms: R2 physical1724.98 feedback1724.98 at8240ms
+lagged 1730mm/100RPM delay60ms: R2 physical1726.72 feedback1726.72 at8200ms
+lagged 1730mm/100RPM delay90ms: R2 physical1727.54 feedback1727.54 at8140ms
+lagged 650mm/110RPM delay90ms: R2 physical647.76 feedback647.76 at5840ms
+lagged 840mm/40RPM delay90ms: R2 physical837.55 feedback837.55 at6680ms
+lagged 920mm/110RPM delay90ms: R2 physical918.12 feedback918.12 at6520ms
+lagged 660mm/50RPM delay90ms: R2 physical657.22 feedback657.22 at4820ms
+lagged 660mm/100RPM delay90ms: R2 physical658.79 feedback658.79 at5580ms
+lagged -660mm/100RPM delay90ms: R2 physical-658.79 feedback-658.79 at5580ms
+lagged 660mm/110RPM delay90ms: R2 physical658.80 feedback658.80 at5880ms
+lagged -660mm/110RPM delay90ms: R2 physical-658.80 feedback-658.80 at5880ms
+delayed straight braking: both directions, 30/60/90ms dispatch delay PASS
+straight_braking: PASS
+route executor smoke tests: PASS
+route_executor: PASS
+bno085 UART timestamp/overflow tests: PASS
+bno085_uart: PASS
+position fault classification: status RX timeout is motor fault, wait deadline is move timeout PASS
+position chaining: feedback gate, no extra stop, calibration/wait/prefix/pause/fault barriers PASS
+PA1 pulse: stop gate, 999/1000ms, wrap, abort/motor/IMU fail low PASS
+stopped wait: boundary, tick wrap, invalid values, fault/abort prevent restart PASS
+task1: 660/wait5/1730/PA1-high1s-low/wait1/550/right30/turn178.75/left30/930/wait1/1610 PASS
+map checkpoints: stop gate, pause, resume next step and preserved heading PASS
+absolute turn: +/-2 starts, stop gate, residual boundaries, bounded correction, zero request, wrap: PASS
+straight targets remain map +90/+180 across drift and wrap: PASS
+absolute arcs: nominal 90-degree length retained with +90/+180 fixed targets
+map planned headings: 0 0 0 0 0 0 0 0 +89.5 +89.5 +89.5 +89.5 +178.75 +178.75
+map prefixes 1..14: DONE without starting the next step
+map fourteen-step/failure tests: PASS
+map_path: PASS
+early step 1: 650mm, right yaw disturbance corrected while moving PASS
+early step 1: 650mm, left yaw disturbance corrected while moving PASS
+early step 4: 840mm, right yaw disturbance corrected while moving PASS
+early step 4: 840mm, left yaw disturbance corrected while moving PASS
+early step 8: 920mm, right yaw disturbance corrected while moving PASS
+early step 8: 920mm, left yaw disturbance corrected while moving PASS
+real map: left30 stop, Task 3 pause, measured 125mm deducted, next 805mm then 1610mm PASS
+post-turn left30: missing position bit reproduces timeout, encoder move reaches pause PASS
+real UART map checkpoint: 650 mm stop, no motion while paused, next strafe once PASS
+fourth move then absolute zero: +/-0.5 drift corrected without redefining zero: PASS
+real UART/IMU post-stop 0.28 degree recovery: zero forward, unchanged distance, DONE: PASS
+0.3 degree drift changes actual integer-RPM UART commands in both directions: PASS
+post-turn +2 degree starting drift returns to fixed map +89.5/+178.75 while moving: PASS
+real map prefix 1: stopped at heading +0, arc D=0.00/T=0.00, HE=0.00
+real map prefix 4: stopped at heading +0, arc D=0.00/T=0.00, HE=0.00
+real map prefix 5: stopped at heading +0, arc D=0.00/T=0.00, HE=0.00
+real map prefix 7: stopped at heading +0, arc D=0.00/T=0.00, HE=0.00
+real map prefix 8: stopped at heading +0, arc D=0.00/T=0.00, HE=0.00
+real map prefix 9: stopped at heading +90, arc D=0.00/T=0.00, HE=0.00
+real map prefix 10: stopped at heading +90, arc D=0.00/T=0.00, HE=0.00
+real map prefix 11: stopped at heading +90, arc D=0.00/T=0.00, HE=-0.10
+real map prefix 12: stopped at heading +90, arc D=0.00/T=0.00, HE=-0.10
+real map prefix 13: stopped at heading +179, arc D=0.00/T=0.00, HE=-0.05
+real map prefix 14: stopped at heading +179, arc D=0.00/T=0.00, HE=-0.05
+Emm raw feedback for 36.6 mm does not trip the 650 mm target: PASS
+straight overshoot diagnostic survives stop and repeated updates: PASS
+straight final-error diagnostic distinguishes R9 from overshoot R8: PASS
+real absolute residual: +2 corrected in-place; +4 faults and stops: PASS
+R41 map: one missing reply at step change and two while moving recovered PASS
+R41 moving map: a valid driver stall report still stops in the same update PASS
+real in-place turn feedback corruption: fault latched, stopped, no next step: PASS
+real map/turn/chassis/protocol integration tests: PASS
+map_integration: PASS
+R41 route: fixed headings, normal position strafes and final closed-loop left30 PASS
+QR gate valid input, cancellation, blocked/reentrant/old data, timeout and wrap PASS
+qr_wait_real: PASS (no fallback after 5 seconds)
+Task1 no-left50: turn directly to forward660; all tail offsets and second turn preserved PASS
+Task2 route: paused after 1730mm, PA1 stays low until task, resumes once PASS
+Task2 route: paused after 1730mm, PA1 stays low until task, resumes once PASS
+YOLO handoff: 260mm remainder/lane correction or endpoint, then 1730mm without a timed wait PASS
+map_config: PASS (configured default 14, overrides 0..14, rejected -1/15)

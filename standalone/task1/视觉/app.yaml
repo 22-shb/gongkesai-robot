@@ -1,0 +1,19 @@
+id: task1_yolo_sweep
+name: Task 1 YOLO Sweep
+name[zh]: 任务1 YOLO逐球
+version: 2.0.1
+author: team
+icon: app.png
+desc: Task 1 YOLO ball sweep and calibrated YOLO bucket alignment, UART0
+files:
+  - main.py
+  - app.yaml
+  - app.png
+  - models/model_11175.mud
+  - models/model_11175_npu.axmodel
+  - models/model_11175_vnpu.axmodel
+  - models/hostage_yolo11s.mud
+  - models/model_11135_npu.axmodel
+  - models/model_11135_vnpu.axmodel
+  - 标定桶位.py
+  - 桶实时预览.py

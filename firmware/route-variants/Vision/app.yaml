@@ -1,0 +1,15 @@
+id: gongkesai_r41_task1_yolo
+name: Gongkesai R41 YOLO
+name[zh]: 工科赛 R41 任务一至任务三 YOLO
+version: 2.2.2
+author: team
+icon: app.png
+desc: Startup QR and Task 1/2/3 YOLO for the Gongkesai R41 route, UART0
+files:
+  - task3_vision
+  - models
+  - 标定桶位.py
+  - 桶实时预览.py
+  - app.png
+  - app.yaml
+  - main.py

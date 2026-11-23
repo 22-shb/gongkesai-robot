@@ -1,0 +1,5 @@
+
+Algorithm : SHA256
+Hash      : 34F1BA9C2DCF94C569DE449ED0913485AEE312F08CC12BA53440AC8BBFE691CC
+Path      : D:\HAL_project\任务3V1.0底盘搜索版\小车\MDK-ARM\build\task_three.hex
+

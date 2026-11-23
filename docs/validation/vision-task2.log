@@ -1,0 +1,10 @@
+Running vision-task2
+UART0: releasing SDK default listener (normally UART4 on this device)
+SDK default listener removal returned 0
+UART0 BACKEND=POSIX / U0T=TX U0R=RX / no pin remapping / DMA_UNASSIGNED / 115200 8N1
+...............................................
+----------------------------------------------------------------------
+Ran 47 tests in 7.887s
+
+OK
+vision-task2 PASS

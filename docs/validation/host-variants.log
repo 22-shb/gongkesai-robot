@@ -1,0 +1,5 @@
+Running variants
+R41_MapOnly: all 18 steps, no task or PA1 output, final stop PASS
+R41_BallOnly: Task1 handoff, 125mm deducted, remaining route and final stop PASS
+BALL2: no-target stops, completed pick allows route handoff PASS
+variants PASS

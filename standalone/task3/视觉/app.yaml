@@ -1,0 +1,35 @@
+id: task3_vision_forward
+name: Task 3 V2 Official
+name[zh]: 任务三 V2 正式版
+version: 2.0.0
+author: team
+icon: ''
+desc: YOLO rescue shapes, forward search and chassis X alignment, wait for car ASCII OK, fixed QR132, UART0
+files:
+  - app.yaml
+  - main.py
+  - 采集标定.py
+  - 任务识别标定.py
+  - config.py
+  - aim.py
+  - aim_calibration.py
+  - 中间人质中心标定_按键开始.py
+  - 设置中心点.py
+  - logic.py
+  - slot_views.py
+  - protocol.py
+  - detector.py
+  - raw_yolo.py
+  - 任务三直接识别.py
+  - 任务三直接识别_等待OK.py
+  - runtime.py
+  - record_protocol.py
+  - recorder.py
+  - camera_setup.py
+  - uart0.py
+  - models/hostage_yolo11s.mud
+  - models/model_11135_npu.axmodel
+  - models/model_11135_vnpu.axmodel
+  - 使用说明.md
+  - 按键标定使用说明.md
+  - 给小车端_任务三视觉对接说明.md

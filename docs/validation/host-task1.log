@@ -1,0 +1,32 @@
+Running task1
+test_both_side_targets_can_return_to_middle_at_50_then_ramp_to_stop (__main__.SweepTests.test_both_side_targets_can_return_to_middle_at_50_then_ramp_to_stop) ... ok
+test_bucket_requires_one_fresh_yolo_box_matching_calibrated_scale (__main__.SweepTests.test_bucket_requires_one_fresh_yolo_box_matching_calibrated_scale) ... ok
+test_calibration_requires_20_stable_box_centers_and_rejects_legacy_rim (__main__.SweepTests.test_calibration_requires_20_stable_box_centers_and_rejects_legacy_rim) ... ok
+test_camera_restart_during_scan_cannot_renumber (__main__.SweepTests.test_camera_restart_during_scan_cannot_renumber) ... ok
+test_dimmer_ball_exposure_is_restored_before_bucket_alignment (__main__.SweepTests.test_dimmer_ball_exposure_is_restored_before_bucket_alignment) ... ok
+test_failed_inference_stops_scan (__main__.SweepTests.test_failed_inference_stops_scan) ... ok
+test_fixed_drop_keeps_jaw_closed_until_arm_finishes (__main__.SweepTests.test_fixed_drop_keeps_jaw_closed_until_arm_finishes) ... skipped 'fixed-pose firmware'
+test_grab_commit_waits_until_wheel_ramp_reaches_zero (__main__.SweepTests.test_grab_commit_waits_until_wheel_ramp_reaches_zero) ... ok
+test_idle_preview_shows_current_grab_reference (__main__.SweepTests.test_idle_preview_shows_current_grab_reference) ... ok
+test_maixvision_single_file_run_loads_both_models (__main__.SweepTests.test_maixvision_single_file_run_loads_both_models) ... ok
+test_missing_models_keep_sweep_stopped_and_log_the_path (__main__.SweepTests.test_missing_models_keep_sweep_stopped_and_log_the_path) ... ok
+test_no_middle_after_replay_holds_gripper (__main__.SweepTests.test_no_middle_after_replay_holds_gripper) ... ok
+test_only_two_balls_and_either_is_target (__main__.SweepTests.test_only_two_balls_and_either_is_target) ... ok
+test_reappearance_and_reversed_or_duplicate_frames (__main__.SweepTests.test_reappearance_and_reversed_or_duplicate_frames) ... ok
+test_scan_stale_uart_stops_without_waiting_for_ramp (__main__.SweepTests.test_scan_stale_uart_stops_without_waiting_for_ramp) ... ok
+test_sweep_ramps_from_50_to_30_then_to_zero (__main__.SweepTests.test_sweep_ramps_from_50_to_30_then_to_zero) ... ok
+test_three_balls_across_frames_for_every_color_order (__main__.SweepTests.test_three_balls_across_frames_for_every_color_order) ... ok
+test_uncalibrated_yolo_bucket_holds_until_three_centered_frames (__main__.SweepTests.test_uncalibrated_yolo_bucket_holds_until_three_centered_frames) ... ok
+test_unseen_target_does_not_grab_a_different_color (__main__.SweepTests.test_unseen_target_does_not_grab_a_different_color) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 1.711s
+
+OK (skipped=1)
+test_fixed_drop_keeps_jaw_closed_until_arm_finishes (__main__.SweepTests.test_fixed_drop_keeps_jaw_closed_until_arm_finishes) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.355s
+
+OK
+task1 PASS
